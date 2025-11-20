@@ -1,0 +1,121 @@
+.reminders-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.reminder-item {
+    position: relative;
+    transition: opacity 0.2s;
+}
+
+.reminder-item.inactive {
+    opacity: 0.6;
+}
+
+.reminder-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.reminder-icon.medication {
+    background-color: var(--color-primary);
+}
+
+.reminder-icon.activity {
+    background-color: var(--color-secondary);
+}
+
+.reminder-details {
+    flex: 1;
+}
+
+.reminder-title {
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.check-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--color-border);
+    transition: color 0.2s;
+    padding: 4px;
+}
+
+.check-button.taken {
+    color: var(--color-success);
+}
+
+.check-button:disabled {
+    cursor: not-allowed;
+}
+
+.reminder-toggle {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+}
+
+/* Switch Toggle */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 34px;
+    height: 20px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 14px;
+    width: 14px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .4s;
+}
+
+input:checked+.slider {
+    background-color: var(--color-primary);
+}
+
+input:focus+.slider {
+    box-shadow: 0 0 1px var(--color-primary);
+}
+
+input:checked+.slider:before {
+    transform: translateX(14px);
+}
+
+.slider.round {
+    border-radius: 34px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}

@@ -1,0 +1,36 @@
+.login-screen {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: var(--spacing-xl);
+    justify-content: center;
+    background: linear-gradient(180deg, var(--color-background) 0%, #eef2f5 100%);
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.logo-container {
+    width: 80px;
+    height: 80px;
+    background-color: rgba(42, 157, 143, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+}
+
+.login-form {
+    background-color: var(--color-surface);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.login-footer {
+    margin-top: auto;
+    padding-top: var(--spacing-xl);
+}
